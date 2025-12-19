@@ -1,0 +1,61 @@
+{
+  "companyName": "TechSolutions Inc.",
+  "departments": [
+    {
+      "departmentName": "Engineering",
+      "head": {
+        "firstName": "Alice",
+        "lastName": "Smith",
+        "employeeId": "ENG-001"
+      },
+      "employees": [
+        {
+          "firstName": "Bob",
+          "lastName": "Johnson",
+          "employeeId": "ENG-002",
+          "skills": ["Python", "Java", "Cloud Computing"],
+          "projects": [
+            {"projectName": "Project Alpha", "status": "Completed"},
+            {"projectName": "Project Beta", "status": "In Progress"}
+          ]
+        },
+        {
+          "firstName": "Charlie",
+          "lastName": "Brown",
+          "employeeId": "ENG-003",
+          "skills": ["JavaScript", "React"],
+          "projects": []
+        }
+      ]
+    },
+    {
+      "departmentName": "Marketing",
+      "head": {
+        "firstName": "Diana",
+        "lastName": "Prince",
+        "employeeId": "MKT-001"
+      },
+      "employees": [
+        {
+          "firstName": "Eve",
+          "lastName": "Adams",
+          "employeeId": "MKT-002",
+          "skills": ["SEO", "Content Creation"],
+          "projects": [
+            {"projectName": "Campaign X", "status": "Pending"},
+            {"projectName": "Social Media Push", "status": "Completed"}
+          ]
+        }
+      ]
+    }
+  ],
+  "location": {
+    "address": "123 Main Street",
+    "city": "Anytown",
+    "zipCode": "12345"
+  },
+  "isActive": true,
+  "foundingYear": 2005,
+  "notes": null
+}
+

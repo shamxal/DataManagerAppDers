@@ -1,0 +1,21 @@
+[
+    {
+        "countryName": "Azerbaijan",
+        "city": [
+            {
+                "name": "Baku",
+                "about": "lkajsdlkajskldjaklsdjlksa"
+            },
+            {
+                "name": "Ganja",
+                "about": "lkajsdlkajskldjaklsdjlksa2131231"
+            }
+        ]
+    },
+    {
+        "countryName": "Turkiye"
+    },
+    {
+        "countryName": "USA"
+    }
+]
