@@ -14,4 +14,5 @@ import Foundation
     - merge: branch-lerin birlesdirilmesi
     - naming: feature/profile-screen, bugfix/
     - repository: git-de olan proyektlerdi
+ 
  */

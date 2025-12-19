@@ -19,8 +19,6 @@ class RegisterController: UIViewController {
     @IBOutlet weak var registerButton: UIButton!
     @IBOutlet weak var errorLabel: UILabel!
     
-    //FileManager
-    
     var users = [User]()
     
     override func viewDidLoad() {
